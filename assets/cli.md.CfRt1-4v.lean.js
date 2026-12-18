@@ -1,0 +1,1 @@
+import{_ as i,o as a,c as n,a0 as t}from"./chunks/framework.CgvzlG1O.js";const g=JSON.parse('{"title":"CLI Tool","description":"","frontmatter":{},"headers":[],"relativePath":"cli.md","filePath":"cli.md"}'),e={name:"cli.md"};function l(h,s,p,k,r,d){return a(),n("div",null,[...s[0]||(s[0]=[t("",106)])])}const E=i(e,[["render",l]]);export{g as __pageData,E as default};
